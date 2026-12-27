@@ -1,0 +1,14 @@
+{
+  "name": "makefun-hourly-solana",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Deterministic TypeScript hourly Solana trading bot for the make.fun Hourly Solana Trading Bot Sprint (Dec 26)",
+  "main": "main.ts",
+  "scripts": {
+    "start": "node main.ts",
+    "test": "node --test main.test.ts"
+  },
+  "engines": { "node": ">=22.6" },
+  "license": "MIT"
+}
